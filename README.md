@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Sanket Hasure 👋
+# Hi, I'm Sanket Hosure 👋
 
 ### MCA Student | Developer | Building Interactive Web Applications
 
