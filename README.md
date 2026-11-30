@@ -17,7 +17,7 @@ Currently pursuing my MCA and strengthening my skills in web and software develo
 ## 👨‍💻 About Me
 
 - 🎓 MCA student at **KLS Gogte Institute of Technology, Belagavi**
-- 🎓 Completed BCA at **JSS Manjunatheshwara Institute, Dharwad**
+- 🎓 Completed BCA at **JSS Shri Manjunatheshwara Institute, Dharwad**
 - 💻 Interested in web development and interactive application development
 - 🌱 Continuously learning and improving my development skills
 - 🤝 Open to collaboration, learning opportunities, and interesting projects
