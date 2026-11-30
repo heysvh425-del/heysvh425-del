@@ -1,32 +1,45 @@
 ## Hi there 👋
 
+
 ## 🚀 Featured Projects
 
-### 📚 StudyVault
-AI-powered academic productivity platform.
+### 🧭 Indoor Office Navigation System
 
-**Technologies:** React, Vite, Tailwind CSS, Node.js, Express, MySQL
+An indoor navigation system designed to help users find offices, departments, and other locations within a building.
 
-**Features:**
-- AI-powered Study Copilot
-- Study notes and academic resources
-- Student productivity tools
+**Project Overview:**
+- Provides navigation inside office buildings.
+- Helps users locate specific offices and departments.
+- Designed to make indoor navigation easier and more efficient.
 
-[View Project](https://github.com/YOUR_USERNAME/StudyVault)
+**Key Features:**
+- Indoor location search
+- Office and department navigation
+- Building navigation and route guidance
+- User-friendly interface
+
+**Technologies Used:**
+Add your actual programming languages, frameworks, and tools here.
+
+**Project Type:** Indoor Navigation | Software Development
+
+[View Project](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)
 
 ---
 
 ### 🌾 Adinath Agri Services
+
 Agricultural services business website and branding project.
 
-**Technologies:** Add your actual technologies here.
-
-**Features:**
+**Project Overview:**
 - Agricultural business information
 - Services and product details
 - Customer-facing website
 
-[View Project](https://github.com/YOUR_USERNAME/adinath-agri-services)
+**Technologies Used:**
+Add your actual technologies here.
+
+[View Project](https://github.com/YOUR_USERNAME/YOUR_REPOSITORY)
 
 
 <!--
