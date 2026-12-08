@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06080f,50:1f6feb,100:8b5cf6&height=210&section=header&text=Sanket%20Hosure&fontSize=48&fontColor=f8fafc&fontAlignY=38&desc=MCA%20Student%20%7C%20Web%20Developer%20%7C%20Interactive%20Application%20Developer&descSize=17&descAlignY=62&animation=fadeIn" width="100%" alt="Sanket Hosure — MCA Student | Web Developer | Interactive Application Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06080f,50:1f6feb,100:8b5cf6&height=220&section=header&text=Sanket%20Hosure&fontSize=58&fontColor=f8fafc&fontAlignY=40&desc=MCA%20Student%20%C2%B7%20Web%20Developer%20%C2%B7%20Interactive%20Application%20Developer&descSize=16&descAlignY=65&animation=fadeIn" width="100%" alt="Sanket Hosure — MCA Student | Web Developer | Interactive Application Developer" />
 
 <a href="https://github.com/heysvh425-del">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=60A5FA&center=true&vCenter=true&width=760&lines=Hi%2C+I'm+Sanket+Hosure;MCA+Student+%40+KLS+Gogte+Institute+of+Technology;Web+%26+Interactive+Application+Developer;Open+to+Internships+%26+Collaboration" alt="Animated typing introduction for Sanket Hosure" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=680&lines=Building+modern+websites+%26+interactive+applications;KLS+Gogte+Institute+of+Technology+%C2%B7+Belagavi;Open+to+internships+%26+collaborative+projects" alt="Animated typing introduction for Sanket Hosure" />
 </a>
 
 [About Me](#about-me) · [Education](#education) · [Technical Skills](#technical-skills) · [Technology Stack](#technology-stack) · [Featured Projects](#featured-projects) · [Currently Learning](#currently-learning) · [GitHub Statistics](#github-statistics) · [Contribution Activity](#contribution-activity) · [Contact](#contact-information)
@@ -21,31 +21,105 @@
 
 I'm an **MCA student** passionate about building interactive applications and modern websites. I enjoy creating user-friendly interfaces, developing functional web experiences, and exploring technologies to solve real-world problems.
 
-- **Focus Areas:** Web development and interactive application development
-- **Experience:** Developing websites and interactive applications with clean, functional user interfaces
-- **Mindset:** Continuously learning and improving technical skills
-- **Availability:** Open to collaboration, internships, and exciting development opportunities
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="28%">Profile</th>
+      <th align="left" width="72%">Details</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Name</strong></td>
+      <td><strong>Sanket Hosure</strong></td>
+    </tr>
+    <tr>
+      <td><strong>Current Education</strong></td>
+      <td>Master of Computer Applications (MCA)</td>
+    </tr>
+    <tr>
+      <td><strong>Institution</strong></td>
+      <td>KLS Gogte Institute of Technology</td>
+    </tr>
+    <tr>
+      <td><strong>Previous Education</strong></td>
+      <td>Bachelor of Computer Applications (BCA)</td>
+    </tr>
+    <tr>
+      <td><strong>Interests</strong></td>
+      <td>Web Development, Interactive Applications</td>
+    </tr>
+    <tr>
+      <td><strong>Career Interests</strong></td>
+      <td>Internships and Development Opportunities</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
 ## Education
 
-- **Master of Computer Applications (MCA)** — *Pursuing*
-  **KLS Gogte Institute of Technology**, Belagavi, Karnataka, India
-
-- **Bachelor of Computer Applications (BCA)** — *Completed*
-  **JSS Shri Manjunatheshwara Institute of UG & PG Studies**, Dharwad, Karnataka, India
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="24%">Qualification</th>
+      <th align="left" width="46%">Institution</th>
+      <th align="left" width="30%">Location</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>MCA</strong> · <em>Pursuing</em></td>
+      <td>KLS Gogte Institute of Technology</td>
+      <td>Belagavi, Karnataka, India</td>
+    </tr>
+    <tr>
+      <td><strong>BCA</strong> · <em>Completed</em></td>
+      <td>JSS Shri Manjunatheshwara Institute of UG &amp; PG Studies</td>
+      <td>Dharwad, Karnataka, India</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
 ## Technical Skills
 
-- **Programming Languages:** `C`, `Python`, `JavaScript` — structured programming, scripting, and problem solving
-- **Frontend Development:** `HTML5`, `CSS3`, `JavaScript`, `React`, `Tailwind CSS` — semantic markup, responsive web design, and modern component-based UIs
-- **Interactive Application Development:** Interactive web applications and usability-focused dynamic user interfaces
-- **Backend Development:** `Node.js`, `Express.js` — server-side development and REST API integration
-- **Database Management:** `MySQL`, `SQLite`, `SQL` — relational database design and querying
-- **Software Engineering & Tooling:** `Git`, `GitHub`, `Visual Studio Code` — application and website development, debugging, and version-controlled workflows
+<table width="100%">
+  <thead>
+    <tr>
+      <th align="left" width="28%">Category</th>
+      <th align="left" width="72%">Skills and Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Programming Languages</strong></td>
+      <td><code>C</code> · <code>Python</code> · <code>JavaScript</code></td>
+    </tr>
+    <tr>
+      <td><strong>Frontend Development</strong></td>
+      <td><code>HTML5</code> · <code>CSS3</code> · <code>React</code> · <code>Tailwind CSS</code></td>
+    </tr>
+    <tr>
+      <td><strong>Backend Development</strong></td>
+      <td><code>Node.js</code> · <code>Express.js</code> · <code>REST APIs</code></td>
+    </tr>
+    <tr>
+      <td><strong>Database Management</strong></td>
+      <td><code>MySQL</code> · <code>SQLite</code> · <code>SQL</code></td>
+    </tr>
+    <tr>
+      <td><strong>Development Tools</strong></td>
+      <td><code>Git</code> · <code>GitHub</code> · <code>Visual Studio Code</code></td>
+    </tr>
+    <tr>
+      <td><strong>Application Development</strong></td>
+      <td>Interactive Web Applications · Responsive Web Design · Dynamic User Interfaces</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
