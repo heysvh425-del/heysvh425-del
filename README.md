@@ -1,16 +1,28 @@
 <div align="center">
 
-# Hi, I'm Sanket Hosure 👋
+<!-- Animated Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=170&section=header&text=Sanket%20Hosure&fontSize=44&fontColor=ffffff&fontAlignY=36&desc=MCA%20Student%20%7C%20Web%20Developer%20%7C%20Interactive%20Application%20Developer&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Sanket Hosure Header" />
 
-### `MCA Student` • `Web Developer` • `Interactive Application Developer`
+<!-- Interactive Typing Effect -->
+<a href="https://github.com/heysvh425-del">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=false&width=640&lines=Hi%2C+I'm+Sanket+Hosure+%F0%9F%91%8B;MCA+Student+%40+KLS+Gogte+Institute+of+Technology;Building+Interactive+Web+Applications;Open+to+Internships+%26+Collaboration" alt="Typing SVG" />
+</a>
+
+<br />
 
 I'm an MCA student passionate about building interactive applications and modern websites. I enjoy creating user-friendly interfaces, developing functional web experiences, and exploring technologies to solve real-world problems.
+
+<br />
+
+<!-- Quick Navigation Links -->
+[👨‍💻 About Me](#-about-me) • [🛠️ Skills](#️-technical-skills) • [💻 Tech Stack](#-tech-stack) • [🚀 Projects](#-featured-projects) • [📊 Stats](#-github-statistics--activity) • [🤝 Connect](#-connect-with-me)
 
 <br />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanket-hosure-6bb/)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sankethosure425@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Projects-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/heysvh425-del)
+![Profile Views](https://komarev.com/ghpvc/?username=heysvh425-del&label=PROFILE%20VIEWS&color=1f6feb&style=for-the-badge)
 
 </div>
 
@@ -45,6 +57,11 @@ I'm an MCA student passionate about building interactive applications and modern
 
 ## 🛠️ Technical Skills
 
+<details open>
+  <summary><strong>📂 Click to expand / collapse Technical Skills Matrix</strong></summary>
+
+<br />
+
 | Category | Technologies & Skills |
 | :--- | :--- |
 | **Programming Languages** | `C` • `Python` • `JavaScript` |
@@ -54,6 +71,8 @@ I'm an MCA student passionate about building interactive applications and modern
 | **Database Management** | `MySQL` • `SQLite` • `SQL` • `Database Design` |
 | **Development Tools** | `Git` • `GitHub` • `Visual Studio Code` |
 | **Software Development** | `Application Development` • `Website Development` • `Debugging` • `Problem Solving` |
+
+</details>
 
 ---
 
@@ -109,11 +128,18 @@ I'm an MCA student passionate about building interactive applications and modern
 
 Developed a professional website for an agricultural services business to showcase its services, business information, and contact details through a modern and user-friendly interface.
 
+<details>
+  <summary><strong>🔍 Click to view highlights & skills</strong></summary>
+
 - Designed a clean and responsive website layout.
 - Organized business information and services for easy access.
 - Focused on usability and a professional user experience.
 
 **Key Skills:** `Web Development` • `Responsive Design` • `UI/UX Design`
+
+</details>
+
+<br />
 
 🔗 [Explore Repositories on GitHub](https://github.com/heysvh425-del?tab=repositories)
 
@@ -125,11 +151,18 @@ Developed a professional website for an agricultural services business to showca
 
 Developed an interactive application designed to help users navigate indoor office spaces and locate important destinations through a user-friendly interface.
 
+<details>
+  <summary><strong>🔍 Click to view highlights & skills</strong></summary>
+
 - Implemented interactive navigation functionality.
 - Designed an interface for exploring indoor locations.
 - Focused on improving navigation and the overall user experience.
 
 **Key Skills:** `Interactive Application Development` • `UI Development` • `Problem Solving`
+
+</details>
+
+<br />
 
 🔗 [Explore Repositories on GitHub](https://github.com/heysvh425-del?tab=repositories)
 
@@ -141,10 +174,17 @@ Developed an interactive application designed to help users navigate indoor offi
 
 ## 🌱 Currently Working On
 
+<details open>
+  <summary><strong>🚀 Active Goals & Focus Areas</strong></summary>
+
+<br />
+
 - Developing interactive web applications with modern user interfaces.
 - Improving my frontend and backend development skills.
 - Exploring technologies for building functional and user-friendly applications.
 - Enhancing my existing projects with better features and usability.
+
+</details>
 
 ---
 
@@ -163,6 +203,10 @@ Developed an interactive application designed to help users navigate indoor offi
   </table>
 
   <br />
+
+  <img src="https://streak-stats.demolab.com?user=heysvh425-del&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+
+  <br /><br />
 
   <a href="https://github.com/heysvh425-del">
     <img src="https://github-readme-activity-graph.vercel.app/graph?username=heysvh425-del&theme=github-compact&hide_border=true" alt="GitHub Activity Graph" />
@@ -187,5 +231,7 @@ I'm always interested in connecting with developers, exploring new technologies,
 *Learning. Building. Improving.*
 
 **Thanks for visiting my profile! ✨**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
