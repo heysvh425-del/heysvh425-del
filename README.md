@@ -1,35 +1,32 @@
 <div align="center">
 
-<!-- Animated Hero Banner -->
+<!-- 1. Animated Hero Banner -->
 <img src="./assets/hero-banner.svg" width="100%" alt="Sanket Hosure — MCA Student, Web Developer, and Interactive Application Developer" />
 
 <br /><br />
 
-<!-- Animated Typing Subtitle -->
+<!-- 2. Typing Introduction -->
 <a href="https://github.com/heysvh425-del">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&lines=MCA+Student+%40+KLS+Gogte+Institute+of+Technology;Building+Interactive+Web+Applications;Open+to+Internships+%26+Collaboration" alt="Animated typing introduction for Sanket Hosure" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Sanket+Hosure;MCA+Student+%40+KLS+Gogte+Institute+of+Technology;Web+%26+Interactive+Application+Developer;Open+to+Internships+%26+Collaboration" alt="Animated typing introduction for Sanket Hosure" />
 </a>
 
 <br />
 
-I'm an MCA student passionate about building interactive applications and modern websites. I enjoy creating user-friendly interfaces, developing functional web experiences, and exploring technologies to solve real-world problems.
-
-<br />
-
-<!-- Compact Anchor Navigation -->
-[About](#about) &nbsp;·&nbsp;
-[Skills](#skills) &nbsp;·&nbsp;
-[Technologies](#technologies) &nbsp;·&nbsp;
-[Projects](#projects) &nbsp;·&nbsp;
-[Current Focus](#current-focus) &nbsp;·&nbsp;
-[GitHub Activity](#github-activity) &nbsp;·&nbsp;
-[Contact](#contact)
+<!-- 3. Quick Navigation -->
+[About Me](#about-me) &nbsp;·&nbsp;
+[Education](#education) &nbsp;·&nbsp;
+[Technical Skills](#technical-skills) &nbsp;·&nbsp;
+[Technology Stack](#technology-stack) &nbsp;·&nbsp;
+[Featured Projects](#featured-projects) &nbsp;·&nbsp;
+[Currently Learning](#currently-learning) &nbsp;·&nbsp;
+[GitHub Statistics](#github-statistics) &nbsp;·&nbsp;
+[Contribution Activity](#contribution-activity) &nbsp;·&nbsp;
+[Contact](#contact-information)
 
 <br /><br />
 
-<!-- Unified Social & Visitor Badges -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/sanket-hosure-6bb/)
-[![Email](https://img.shields.io/badge/Email-sankethosure425%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:sankethosure425@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Contact-0F172A?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:sankethosure425@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-heysvh425--del-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/heysvh425-del)
 ![Profile Views](https://komarev.com/ghpvc/?username=heysvh425-del&label=PROFILE%20VIEWS&color=3B82F6&style=for-the-badge)
 
@@ -39,29 +36,35 @@ I'm an MCA student passionate about building interactive applications and modern
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-## About
+## About Me
+
+I'm an **MCA student** passionate about building interactive applications and modern websites. I enjoy creating user-friendly interfaces, developing functional web experiences, and exploring technologies to solve real-world problems.
+
+- **Focus Areas:** Web development and interactive application development
+- **Experience:** Developing websites and interactive applications with clean, functional interfaces
+- **Mindset:** Continuously learning and improving my technical skills
+- **Availability:** Open to collaboration, internships, and exciting development opportunities
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
+
+## Education
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-#### Education
-
-- **Pursuing MCA**
-  KLS Gogte Institute of Technology, Belagavi, Karnataka, India
-
-- **Completed BCA**
-  JSS Shri Manjunatheshwara Institute of UG & PG Studies, Dharwad, Karnataka, India
+#### Master of Computer Applications (MCA)
+**KLS Gogte Institute of Technology**
+<sub>Belagavi, Karnataka, India · Pursuing</sub>
 
     </td>
     <td width="50%" valign="top">
 
-#### Profile & Availability
-
-- **Focus Areas:** Web development and interactive application development
-- **Experience:** Developing modern websites and interactive applications
-- **Growth:** Continuously learning and refining technical skills
-- **Availability:** Open to collaboration, internships, and development opportunities
+#### Bachelor of Computer Applications (BCA)
+**JSS Shri Manjunatheshwara Institute of UG &amp; PG Studies**
+<sub>Dharwad, Karnataka, India · Completed</sub>
 
     </td>
   </tr>
@@ -71,38 +74,40 @@ I'm an MCA student passionate about building interactive applications and modern
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-## Skills
+## Technical Skills
 
-| Capability | Core Focus |
+| Domain | Capabilities &amp; Practices |
 | :--- | :--- |
-| **Programming & Logic** | Problem solving, structured programming, and scripting (`C`, `Python`, `JavaScript`) |
-| **Frontend Development** | Responsive web design, semantic markup, and modern styling (`HTML5`, `CSS3`, `React`, `Tailwind CSS`) |
-| **Interactive Applications** | Dynamic user interfaces and usability-focused interactive web experiences |
-| **Backend & APIs** | Server-side application development and REST API integration (`Node.js`, `Express.js`) |
-| **Database Management** | Relational schema design and SQL querying (`MySQL`, `SQLite`, `SQL`) |
-| **Software Engineering** | Application & website development, debugging, and version-controlled workflows (`Git`, `GitHub`, `VS Code`) |
+| **Programming Languages** | Structured programming, scripting, and problem solving |
+| **Frontend Development** | Semantic HTML, modern CSS, responsive web design, and component-based UIs |
+| **Interactive Application Development** | Dynamic user interfaces and usability-focused interactive workflows |
+| **Backend Development** | Server-side application development and REST API design |
+| **Database Management** | Relational database design and SQL querying |
+| **Software Engineering &amp; Tooling** | Application development, website development, debugging, and Git version control |
 
 <br />
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-## Technologies
+## Technology Stack
 
 <div align="center">
-  <img src="./assets/skills-architecture.svg" width="100%" alt="Grouped Technology Architecture: Programming Languages, Frontend UI, Backend and Data, Workflow Tools" />
 
-  <br /><br />
+<img src="./assets/skills-architecture.svg" width="100%" alt="Technology Stack Architecture: C, Python, JavaScript, HTML5, CSS3, React, Tailwind CSS, Node.js, Express.js, MySQL, SQLite, Git, GitHub, VS Code" />
 
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,py,js,html,css,react,tailwind,nodejs,express,mysql,sqlite,git,github,vscode&perline=7&theme=dark" alt="Technologies: C, Python, JavaScript, HTML5, CSS3, React, Tailwind CSS, Node.js, Express.js, MySQL, SQLite, Git, GitHub, VS Code" />
-  </a>
+<br /><br />
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=c,py,js,html,css,react,tailwind,nodejs,express,mysql,sqlite,git,github,vscode&perline=7&theme=dark" alt="Technology Stack Icons: C, Python, JavaScript, HTML, CSS, React, Tailwind CSS, Node.js, Express.js, MySQL, SQLite, Git, GitHub, VS Code" />
+</a>
+
 </div>
 
 <br />
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-## Projects
+## Featured Projects
 
 <table>
   <tr>
@@ -113,7 +118,7 @@ I'm an MCA student passionate about building interactive applications and modern
 
 <br /><br />
 
-<a href="https://github.com/heysvh425-del?tab=repositories">
+<a href="https://github.com/heysvh425-del/adinath-agri-source">
   <img src="./assets/project-adinath.svg" width="100%" alt="Adinath Agri Services — Responsive Website Visual Preview" />
 </a>
 
@@ -121,20 +126,22 @@ I'm an MCA student passionate about building interactive applications and modern
 
 Developed a professional website for an agricultural services business to showcase its services, business information, and contact details through a modern and user-friendly interface.
 
+**Verified Stack:** `Python` · `JavaScript` · `HTML` · `CSS`
+
 <details>
-  <summary><strong>Key Highlights &amp; Skills</strong></summary>
+  <summary><strong>Key Features &amp; Focus</strong></summary>
 
-- Designed a clean and responsive website layout.
-- Organized business information and services for easy access.
-- Focused on usability and a professional user experience.
+- Clean and responsive website layout across devices
+- Organized business information and services for easy access
+- Focused on usability and a professional user experience
 
-**Key Skills:** `Web Development` · `Responsive Design` · `UI/UX Design`
+**Skills Applied:** `Web Development` · `Responsive Design` · `UI/UX Design`
 
 </details>
 
 <br />
 
-[![Explore Repositories](https://img.shields.io/badge/Explore_Repositories-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/heysvh425-del?tab=repositories)
+[![View Repository](https://img.shields.io/badge/View_Repository-adinath--agri--source-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/heysvh425-del/adinath-agri-source)
 
     </td>
     <td width="50%" valign="top">
@@ -144,7 +151,7 @@ Developed a professional website for an agricultural services business to showca
 
 <br /><br />
 
-<a href="https://github.com/heysvh425-del?tab=repositories">
+<a href="https://github.com/heysvh425-del/Indoor-Ofiice-Navigation-System">
   <img src="./assets/project-indoor-nav.svg" width="100%" alt="Indoor Office Navigation System — Interactive Floor Map Visual Preview" />
 </a>
 
@@ -152,20 +159,22 @@ Developed a professional website for an agricultural services business to showca
 
 Developed an interactive application designed to help users navigate indoor office spaces and locate important destinations through a user-friendly interface.
 
+**Verified Stack:** `Python` · `HTML`
+
 <details>
-  <summary><strong>Key Highlights &amp; Skills</strong></summary>
+  <summary><strong>Key Features &amp; Focus</strong></summary>
 
-- Implemented interactive navigation functionality.
-- Designed an interface for exploring indoor locations.
-- Focused on improving navigation and the overall user experience.
+- Interactive navigation functionality for indoor spaces
+- Intuitive interface for exploring office locations and destinations
+- Focused on improving wayfinding and the overall user experience
 
-**Key Skills:** `Interactive Application Development` · `UI Development` · `Problem Solving`
+**Skills Applied:** `Interactive Application Development` · `UI Development` · `Problem Solving`
 
 </details>
 
 <br />
 
-[![Explore Repositories](https://img.shields.io/badge/Explore_Repositories-GitHub-0F172A?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/heysvh425-del?tab=repositories)
+[![View Repository](https://img.shields.io/badge/View_Repository-Indoor--Ofiice--Navigation--System-0F172A?style=for-the-badge&logo=github&logoColor=A78BFA)](https://github.com/heysvh425-del/Indoor-Ofiice-Navigation-System)
 
     </td>
   </tr>
@@ -175,7 +184,7 @@ Developed an interactive application designed to help users navigate indoor offi
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-## Current Focus
+## Currently Learning
 
 - Developing interactive web applications with modern user interfaces.
 - Improving frontend and backend development skills.
@@ -186,12 +195,12 @@ Developed an interactive application designed to help users navigate indoor offi
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-## GitHub Activity
+## GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/heysvh425-del">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=heysvh425-del&theme=tokyonight" alt="GitHub Profile Details Summary for heysvh425-del" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=heysvh425-del&theme=tokyonight" alt="GitHub Profile Summary Details for heysvh425-del" />
 </a>
 
 <table>
@@ -200,7 +209,7 @@ Developed an interactive application designed to help users navigate indoor offi
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=heysvh425-del&theme=tokyonight" alt="GitHub Repository and Commit Statistics for heysvh425-del" />
     </td>
     <td align="center">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=heysvh425-del&theme=tokyonight" alt="Repositories per Language for heysvh425-del" />
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=heysvh425-del&theme=tokyonight" alt="GitHub Language Statistics for heysvh425-del" />
     </td>
   </tr>
 </table>
@@ -209,19 +218,25 @@ Developed an interactive application designed to help users navigate indoor offi
 
 <img src="https://streak-stats.demolab.com?user=heysvh425-del&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak for heysvh425-del" />
 
-<br /><br />
-
-<a href="https://github.com/heysvh425-del">
-  <img src="https://ghchart.rshah.org/60a5fa/heysvh425-del" width="100%" alt="GitHub Contribution Graph for heysvh425-del" />
-</a>
-
 </div>
 
 <br />
 <img src="./assets/divider.svg" width="100%" alt="" />
 <br />
 
-## Contact
+## Contribution Activity
+
+<div align="center">
+  <a href="https://github.com/heysvh425-del">
+    <img src="https://ghchart.rshah.org/60a5fa/heysvh425-del" width="100%" alt="GitHub Contribution Graph for heysvh425-del" />
+  </a>
+</div>
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
+
+## Contact Information
 
 <div align="center">
 
@@ -229,12 +244,13 @@ I'm always interested in connecting with developers, exploring new technologies,
 
 <br />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/sanket-hosure-6bb/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sanket--hosure--6bb-0F172A?style=for-the-badge&logo=linkedin&logoColor=60A5FA)](https://www.linkedin.com/in/sanket-hosure-6bb/)
 [![Email](https://img.shields.io/badge/Email-sankethosure425%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=A78BFA)](mailto:sankethosure425@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Projects-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/heysvh425-del)
+[![GitHub](https://img.shields.io/badge/GitHub-heysvh425--del-0F172A?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/heysvh425-del)
 
 <br /><br />
 
+<!-- 13. Animated Footer -->
 <img src="./assets/footer-banner.svg" width="100%" alt="Building meaningful solutions through code — Learning. Building. Improving." />
 
 </div>
